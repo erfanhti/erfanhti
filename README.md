@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ Erfan Hatami is a frontend developer building modern, responsive, and user-friendly web applications. Working primarily with React, Next.js, TypeScript, and JavaScript, his projects include full-stack e-commerce applications, real estate platforms, Redux-powered shopping carts, and live cryptocurrency price trackers.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
